@@ -1,0 +1,23 @@
+{
+    "movie_night": "Movie Night",
+
+    "nav.current_event": "Current Event",
+    "nav.about": "About .mmp4",
+
+    "info.intro": "Come by and enjoy a movie, aperitif, and conversation. Feel free to bring friends!",
+    "info.add_calendar": "Add to your calendar",
+    "info.when": "When:",
+    "info.date_time": "December 18, 2025, 17:00",
+    "info.where": "Where:",
+    "info.cost": "Cost:",
+    "info.cost_text": "Suggested donation (approx. 3 CHF)",
+
+    "film.about_title": "About the Film",
+    "film.about_1": "<b>Lady Bird</b> is a US-American coming-of-age drama directed by <b>Greta Gerwig</b>, based on an original screenplay by the director. The film tells the story of the strong-willed Christine McPherson, played by <b>Saoirse Ronan</b>, who longs to leave her hometown in California and study on the US East Coast. This leads to conflicts primarily with her mother, played by <b>Laurie Metcalf</b>, who tries to keep the family together.",
+    "film.about_2": "The film premiered on September 1, 2017, at the Telluride Film Festival. Lady Bird received numerous awards, including <b>two Golden Globe Awards</b> in 2018 for Best Motion Picture – Musical or Comedy and for lead actress Saoirse Ronan, as well as <b>five Oscar nominations</b>, including Best Picture.",
+
+    "about.title": "ABOUT .mmp4",
+    "about.1": "We are <b>Stella Bollinger, Chiara Rubin, Alicia Gregorini, Enrico Fusaro, and Maya Baumann</b>",
+    "about.2": ".mmp4 is a pilot project for a <b>film club for MMP students</b> in Bern. It is about watching films together and optionally exchanging ideas in a <b>discussion round</b> afterwards. .mmp4 aims to be an opportunity to discover new films.",
+    "about.3": "With the screening of the film <b><i>Lady Bird</i></b>, we want to test the concept. If there is interest, more regular film evenings will be organized in the following semesters."
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>.mmp4</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <div id="myNav" class="overlay">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <div class="overlay-content">
+    <a href="/index.html" data-i18n="nav.current_event">Aktuelles Event</a>
+    <a href="/about.html" data-i18n="nav.about">Über .mmp4</a>
+  </div>
+</div>
+    <header>
+        <span class="menu" onclick="openNav()">&#9776;</span> <a href=".">.mmp4</a>
+        <span class="language-switcher">
+            <a href="index.html" onclick="changeLanguage('en')">en</a> |
+            <a href="index.html" onclick="changeLanguage('de')">de</a>
+        </span>
+    </header>
+
+    <div class="title">
+        <h3 data-i18n="movie_night">FILMABEND</h3>
+        <h2>HOLZIKOFENWEG 08</h2>
+        <h1>LADY BIRD</h1>
+
+        <img class="title-image" src="assets/ladybird041.png" alt="Lady Bird">
+    </div>
+
+    <div style="visibility: hidden; max-height: 100vh">
+        <h3 data-i18n="movie_night">FILMABEND</h3>
+        <h2>HOLZIKOFENWEG 08</h2>
+        <h1>LADY BIRD</h1>
+
+        <img class="title-image" src="assets/ladybird041.png" alt="Lady Bird">
+    </div>
+
+    <div class="arrow">&#9947;</div>
+
+    <section class="info">
+        <p data-i18n="info.intro"></p>
+        <a href="mmp4-filmabend-lady-bird.ics" class="calendar-button" data-i18n="info.add_calendar"></a>
+        <p><strong data-i18n="info.when"></strong><br><span data-i18n="info.date_time"></span></p>
+        <p><strong data-i18n="info.where"></strong><br>Studio 140, Holzikofenweg 08</p>
+        <p><strong data-i18n="info.cost"></strong><br><span data-i18n="info.cost_text"></span></p>
+
+        <p class="about-film" data-i18n="film.about_title"></p>
+        <iframe  src="https://www.youtube.com/embed/cNi_HC839Wo" title="Lady Bird | Official Trailer HD | A24" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p data-i18n="film.about_1"></p>
+        <p data-i18n="film.about_2"></p>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

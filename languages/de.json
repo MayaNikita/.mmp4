@@ -1,0 +1,23 @@
+{
+    "movie_night": "Filmabend",
+    
+    "nav.current_event": "Aktuelles Event",
+    "nav.about": "Über .mmp4",
+    
+    "info.intro": "Komm vorbei und geniesse Film, Apéro und Austausch. Bring gerne Freund*innen mit!",
+    "info.add_calendar": "In deinem Kalender eintragen",
+    "info.when": "Wann:",
+    "info.date_time": "18. Dezember 2025, 17:00 Uhr",
+    "info.where": "Wo:",
+    "info.cost": "Kosten:",
+    "info.cost_text": "Spendenbeitrag (Richtwert 3 CHF)",
+
+    "film.about_title": "Über den Film",
+    "film.about_1": "<b>Lady Bird</b> ist ein US-amerikanisches Filmdrama mit Coming-of-Age-Elementen von <b>Greta Gerwig</b>, das auf einem Originaldrehbuch der Regisseurin basiert. Der Film erzählt von der willensstarken Christine McPherson, dargestellt von <b>Saoirse Ronan</b>, die sich danach sehnt, ihre kalifornische Heimatstadt zu verlassen und an der US-Ostküste zu studieren. Dadurch gerät sie vor allem in Konflikt mit ihrer Mutter, gespielt von <b>Laurie Metcalf</b>, die versucht, die Familie zusammenzuhalten.",
+    "film.about_2": "Die Premiere des Films erfolgte am 1. September 2017 im Rahmen des Telluride Film Festivals. Lady Bird wurde eine Vielzahl an Auszeichnungen zuteil, darunter <b>zwei Golden Globe Awards</b> 2018 für die beste Filmkomödie und für Hauptdarstellerin Saoirse Ronan sowie <b>fünf Oscar-Nominierungen</b>, unter anderem als bester Film.",
+
+    "about.title": "ÜBER .mmp4",
+    "about.1": "Wir sind <b>Stella Bollinger, Chiara Rubin, Alicia Gregorini, Enrico Fusaro und Maya Baumann</b>",
+    "about.2": ".mmp4 ist ein Pilotprojekt für einen <b>Filmclub für MMP-Studierende</b> in Bern. Dabei geht es darum mit Gesellschaft Filme zu schauen und sich in einer optionalen anschliessenden <b>Diskussionsrunde</b> auszutauschen. .mmp4 soll eine Mölglichkeit sein neue Filme zu entdecken.",
+    "about.3": "Mit dem Screening des Films <b><i>Lady Bird</i></b> wollen wir das Konzept testen. Bei vorhandenem Interesse werden in den kommenden Semestern weitere regelmässige Filmeabende organisiert."
+}

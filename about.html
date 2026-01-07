@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>.mmp4</title>
+    <link rel="stylesheet" href="about.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <div id="myNav" class="overlay">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <div class="overlay-content">
+    <a href="/index.html" data-i18n="nav.current_event">Aktuelles Event</a>
+    <a href="/about.html" data-i18n="nav.about">Über .mmp4</a>
+  </div>
+</div>
+    <header>
+        <span class="menu" onclick="openNav()">&#9776;</span> <a href=".">.mmp4</a>
+        <span class="language-switcher">
+            <a href="about.html" onclick="changeLanguage('en')">en</a> |
+            <a href="about.html" onclick="changeLanguage('de')">de</a>
+        </span>
+    </header>
+
+    <section class="about-section">
+        <h1 data-i18n="about.title" ></h1>
+        <p data-i18n="about.1"></p>
+        <p data-i18n="about.2"></p>
+        <p data-i18n="about.3"></p>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
